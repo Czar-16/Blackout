@@ -1,0 +1,9 @@
+html[data-blackout-enabled] {
+  filter: invert(1) hue-rotate(180deg);
+  transition: filter 0.3s ease;
+}
+html[data-blackout-enabled] img,
+html[data-blackout-enabled] video,
+html[data-blackout-enabled] canvas {
+  filter: invert(1) hue-rotate(180deg);
+}

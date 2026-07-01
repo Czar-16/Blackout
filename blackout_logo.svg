@@ -1,0 +1,64 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8ff00" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#c8ff00" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#c8ff00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8ff00" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#a8dd00" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="rimLight" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#c8ff00" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c8ff00" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="logoClip">
+      <rect x="0" y="0" width="512" height="512" rx="96"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="512" height="512" rx="96" fill="#000000"/>
+
+  <!-- Subtle glow -->
+  <circle cx="256" cy="240" r="220" fill="url(#glowGrad)" clip-path="url(#logoClip)"/>
+
+  <!-- Outer orbit ring -->
+  <circle cx="256" cy="240" r="155" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+
+  <!-- Accent arc -->
+  <path d="M 122 155 A 155 155 0 0 1 390 155" fill="none" stroke="#c8ff00" stroke-width="1.5" stroke-opacity="0.18" stroke-linecap="round"/>
+
+  <!-- Main planet (dark) -->
+  <circle cx="256" cy="240" r="120" fill="#0d0d0d" stroke="#1c1c1c" stroke-width="1.5"/>
+
+  <!-- Rim light -->
+  <circle cx="256" cy="240" r="120" fill="url(#rimLight)"/>
+
+  <!-- Moon glow fill -->
+  <circle cx="256" cy="240" r="112" fill="url(#moonGlow)"/>
+
+  <!-- Black offset circle to create crescent -->
+  <circle cx="215" cy="215" r="112" fill="#000000"/>
+
+  <!-- Crescent edge glow arc -->
+  <path d="M 256 128 A 112 112 0 1 1 156 328" fill="none" stroke="#c8ff00" stroke-width="2" stroke-opacity="0.4" stroke-linecap="round"/>
+
+  <!-- Star dots -->
+  <circle cx="115" cy="110" r="2" fill="#c8ff00" opacity="0.5"/>
+  <circle cx="398" cy="125" r="1.5" fill="#c8ff00" opacity="0.4"/>
+  <circle cx="380" cy="360" r="2" fill="#c8ff00" opacity="0.35"/>
+  <circle cx="100" cy="335" r="1.5" fill="#c8ff00" opacity="0.3"/>
+  <circle cx="440" cy="240" r="1" fill="#c8ff00" opacity="0.45"/>
+  <circle cx="68" cy="225" r="1" fill="#c8ff00" opacity="0.3"/>
+
+  <!-- Wordmark -->
+  <text x="256" y="456" text-anchor="middle" font-family="'Arial Black', 'Helvetica Neue', sans-serif" font-size="42" font-weight="900" letter-spacing="6" fill="#ffffff" opacity="0.9">BLACKOUT</text>
+
+  <!-- Accent underline -->
+  <line x1="110" y1="466" x2="402" y2="466" stroke="#c8ff00" stroke-width="1" stroke-opacity="0.4"/>
+
+  <!-- Card border glow -->
+  <rect x="0" y="0" width="512" height="512" rx="96" fill="none" stroke="#c8ff00" stroke-width="1" stroke-opacity="0.1"/>
+</svg>

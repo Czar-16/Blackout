@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body {
+        margin: 0;
+        padding: 12px;
+        font-family: system-ui, sans-serif;
+        background: #181818;
+        color: #ffffff;
+        width: 180px; /* slightly smaller popup */
+        box-sizing: border-box;
+      }
+      button {
+        width: 100%;
+        min-height: 28px; /* smaller size */
+        font-size: 13px;
+        font-weight: 600;
+        color: #ffffff;
+        background: linear-gradient(135deg, #444444, #000000);
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+        transition:
+          transform 0.1s,
+          box-shadow 0.2s;
+      }
+      button:hover {
+        background: linear-gradient(135deg, #555555, #111111);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.8);
+      }
+      button:active {
+        transform: translateY(1px);
+        box-shadow: 0 2px 4px rgba(0, 0, 0.15, 0.25);
+      }
+      button:hover {
+        box-shadow: 0 4px 12px rgba(0, 0.5, 0.15, 0.25);
+      }
+      button:active {
+        transform: translateY(1px);
+      }
+    </style>
+  </head>
+  <body>
+    <img
+      src="icons/icon.png"
+      alt="Blackout logo"
+      style="
+        display: block;
+        margin: 0 auto 12px auto;
+        width: 40px;
+        height: auto;
+      "
+    />
+    <button id="toggle">Dark Mode</button>
+    <script src="popup.js"></script>
+  </body>
+</html>
