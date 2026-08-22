@@ -6,7 +6,10 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "blackout@Czar16.dev",
-      "strict_min_version": "109.0"
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     }
   },
   "action": {
@@ -20,7 +23,6 @@
   "permissions": ["storage", "scripting", "tabs", "activeTab"],
   "host_permissions": ["<all_urls>"],
   "background": {
-    "service_worker": "background.js",
     "scripts": ["background.js"]
   },
   "content_scripts": [
