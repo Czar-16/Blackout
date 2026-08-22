@@ -5,11 +5,14 @@
   "version": "1.0",
   "browser_specific_settings": {
     "gecko": {
-      "id": "blackout@Czar16.dev",
-      "strict_min_version": "109.0",
+      "id": "blackout@czar16.dev",
+      "strict_min_version": "140.0",
       "data_collection_permissions": {
         "required": ["none"]
       }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
     }
   },
   "action": {
